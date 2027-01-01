@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>Личный 2026 → 2027</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f3f5ea">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Мой 2027">
+<link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preload" href="fonts/soledago.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/bistra.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"></head><body>
+<nav id="tabs" aria-label="Разделы"></nav>
+<main id="sheet"></main>
+<button id="env" aria-expanded="false" aria-controls="pack"><span class="tin"><img src="art/box.webp" alt="" width="480" height="561"><img class="loot" src="art/loot.webp" alt="" width="480" height="561"></span><span class="lb">стикеры</span></button>
+<button id="pop"><img src="art/popper.webp" alt="" width="348" height="520"><span class="lb">Отметить</span></button>
+<section id="pack" hidden aria-label="Пак стикеров"><button id="packx">Закрыть</button><p>Нажми на стикер или перетащи его на ленту</p><button id="addph">+ Фото на ленту</button><button id="own">+ Свой стикер, PNG</button><div id="grid"></div></section>
+<span id="stat" role="status" hidden></span>
+<div id="toast" role="status" hidden></div>
+<input type="file" id="file" accept="image/*" hidden>
+<script>navigator.storage?.persist?.().catch(()=>{})</script>
+<script src="art.js"></script><script src="pages.js"></script><script src="book.js"></script><script src="app.js"></script></body></html>
